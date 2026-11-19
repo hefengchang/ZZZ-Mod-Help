@@ -12,7 +12,7 @@ sidebar_position: 0
 
 https://gamebanana.com/tuts/18948
 
-1. 删除XXMI文件中zzmi相关文件，然后使用自动修复功能。
+1. 删除当前设置的路径中的zzmi相关文件（注意备份mod），然后使用修复ZZMI功能功能。
 
 <img src="/assets/ZAOhb6IMyowCHzx04kvcGwvNnAd.png" src-width="1236" src-height="674" align="center"/>
 

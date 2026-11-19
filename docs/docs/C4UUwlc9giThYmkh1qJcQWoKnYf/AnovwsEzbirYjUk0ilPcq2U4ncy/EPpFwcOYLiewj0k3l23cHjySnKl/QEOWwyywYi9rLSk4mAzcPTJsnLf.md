@@ -38,3 +38,5 @@ XXMI用户开启与关闭红字则更简单：
 
 <img src="/assets/OwgLbYl7HobO51xv35pctwLVn3E.png" src-width="1210" src-height="566" align="center"/>
 
+<img src="/assets/HwEZbubMOoLwD5xdLkkc9IVnnwc.png" src-width="886" src-height="396" align="center"/>
+

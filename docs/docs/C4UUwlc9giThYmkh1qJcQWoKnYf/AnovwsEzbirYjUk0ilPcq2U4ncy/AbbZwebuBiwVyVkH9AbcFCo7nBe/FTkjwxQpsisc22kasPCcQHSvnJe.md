@@ -39,3 +39,7 @@ $swapvar = 0,1,2,3,4,5  #每次按下K键时，$swapvar 的值会在 0, 1, 2, 3 
 $creditinfo = 0  #每次按下k键时，$creditinfo的值都会被设置为0
 ```
 
+XXMI用户可在设置中关闭以下功能，清除未知mod设置
+
+<img src="/assets/QtMRbQe4xoCBMpx7OrNckIMLnHh.png" src-width="788" src-height="400" align="center"/>
+
