@@ -17,3 +17,5 @@ sidebar_position: 3
 
 https://gamebanana.com/tools/20010（2.0F导致的橘福福错误添加节，在2.0G中得到修复，需要下载专用修复工具）
 
+https://gamebanana.com/posts/13306852#post_13306852
+

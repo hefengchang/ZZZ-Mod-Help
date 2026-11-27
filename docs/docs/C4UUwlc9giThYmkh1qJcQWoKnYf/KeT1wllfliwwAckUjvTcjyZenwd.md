@@ -17,6 +17,8 @@ https://www.fanbox.cc/
 
 N网：https://www.nexusmods.com/games/zenlesszonezero
 
+loverslab:https://www.loverslab.com/topic/238932-zenless-zone-zero-mods/
+
 香蕉网：需要科学上网，https://gamebanana.com/games/19567
 
 可在B站搜索教程，或者看下面的教程
